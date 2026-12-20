@@ -1,0 +1,1 @@
+# Fuguloi.github.io
